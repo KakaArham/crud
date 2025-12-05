@@ -1,0 +1,294 @@
+/* ===========================
+   Reset & Global Styles
+=========================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    padding: 20px;
+    color: #333;
+}
+
+/* ===========================
+   Typography
+=========================== */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+/* ===========================
+   Layout: Top & Header Bar
+=========================== */
+.top-bar {
+    width: 90%;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.header-bar {
+    width: 90%;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+.btn-logout {
+    background-color: red;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-logout:hover {
+    background-color: #a71d2a;
+}
+
+.btn-tambah {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-tambah:hover {
+    background-color: #0056b3;
+}
+
+/* ===========================
+   Search Form
+=========================== */
+.search-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-form input[type="text"] {
+    padding: 8px 12px;
+    width: 300px;
+    border: 1.8px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.search-form input[type="text"]:focus {
+    border-color: #007bff;
+}
+
+.search-form button {
+    padding: 8px 14px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.search-form button:hover {
+    background: #1e7e34;
+}
+
+/* ===========================
+   Table Styling
+=========================== */
+table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f5ff;
+}
+
+/* ===========================
+   Table Action Buttons
+=========================== */
+.aksi a {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 4px;
+    margin: 0 2px;
+    color: white;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+/* khusus warna link + ikon edit */
+.aksi .btn-edit {
+    background-color: #28a745;
+}
+.aksi .btn-edit:hover {
+    background-color: #1e7e34;
+}
+
+/* khusus warna link + ikon hapus */
+.aksi .btn-delete {
+    background-color: #dc3545;
+}
+.aksi .btn-delete:hover {
+    background-color: #a71d2a;
+}
+
+.aksi i {
+    font-size: 14px;
+}
+
+/* ===========================
+   Images
+=========================== */
+img {
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.search-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-form input[type="text"] {
+    padding: 8px 12px;
+    width: 300px;
+    border: 1.8px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.search-form input[type="text"]:focus {
+    border-color: #007bff;
+}
+
+.search-form button {
+    padding: 8px 14px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.loader {
+  width: 24px;      /* jangan terlalu kecil */
+  height: 24px;
+  display: none;    /* default hidden */
+  background: none; /* biar gak ada background putih */
+  object-fit: contain; /* biar proporsional */
+}
+/* ===========================
+   Responsive Design Fix
+=========================== */
+
+/* Biar table bisa discroll di HP */
+.table-wrapper {
+    width: 90%;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+table {
+    min-width: 600px; /* jangan terlalu kecil, biar bisa scroll */
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .header-bar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .header-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .search-form input,
+    .search-form button {
+        width: 100%;
+    }
+
+    .btn-tambah,
+    .btn-logout {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+}
+
+/* Mobile kecil */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 18px;
+    }
+
+    table,
+    th,
+    td {
+        font-size: 13px;
+        padding: 6px;
+    }
+}
+
+@media print {
+    .btn-logout, .aksi, .search-form, .top-bar, .header-bar, .btn-tambah {
+        display: none;
+    }
+}

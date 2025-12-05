@@ -1,0 +1,198 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container utama */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 480px;   /* fleksibel, login lebih kecil, ubah data tetap muat */
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animasi muncul */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Judul */
+h1 {
+    text-align: center;
+    margin-bottom: 22px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* List form */
+form ul {
+    list-style: none;
+}
+
+form ul li {
+    margin-bottom: 16px;
+}
+
+/* Label */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Input umum */
+input[type="text"],
+input[type="password"],
+input[type="file"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.8px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background: #fafafa;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="file"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 0 3px rgba(37, 117, 252, 0.15);
+    outline: none;
+    background: #fff;
+}
+
+/* Tombol utama */
+input[type="submit"],
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background: linear-gradient(135deg, #2575fc, #6a11cb);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 117, 252, 0.3);
+}
+
+/* Checkbox + label */
+#remember {
+    margin-right: 6px;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+form ul li label[for="remember"] {
+    display: inline-block;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Link login/daftar */
+p.register-link {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+    color: #555;
+}
+
+p.register-link a {
+    color: #2575fc;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+p.register-link a:hover {
+    color: #6a11cb;
+}
+
+.header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 20px;
+    height: 60px; /* pastikan header cukup tinggi */
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 22px;
+    line-height: 60px; /* samakan dengan tinggi header supaya vertikal center */
+}
+
+.header .back-btn {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 28px;       /* ukuran panah */
+    width: 48px;           /* tombol lebih besar */
+    height: 48px;
+    border-radius: 50%;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.header .back-btn:hover {
+    background: #ddd;
+    transform: translateY(-50%) scale(1.1);
+}
+
+
+/* Preview gambar */
+.form-group img {
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    max-width: 120px;
+    display: block;
+}
+
+
+
